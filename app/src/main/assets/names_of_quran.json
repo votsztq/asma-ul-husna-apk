@@ -1,0 +1,591 @@
+[
+  {
+    "name_id": 1,
+    "grid_position": 1,
+    "arabic": "الْقُرْآنُ",
+    "transliteration": "Al-Qur'an",
+    "aliases": [
+      "al quran",
+      "quran",
+      "kuran",
+      "al qur'an",
+      "القرآن",
+      "قرآن"
+    ],
+    "meaning": "The Recitation",
+    "quran_ref": "Surah Al-Isra 17:9 — 'Indeed, this Qur'an guides to that which is most upright.'",
+    "hadith_ref": "Classical Asma al-Qur'an (Al-Itqan fi 'Ulum al-Qur'an) — The primary and most frequently revealed Name of Allah's Book."
+  },
+  {
+    "name_id": 2,
+    "grid_position": 2,
+    "arabic": "الْفُرْقَانُ",
+    "transliteration": "Al-Furqan",
+    "aliases": [
+      "al furqan",
+      "furqan",
+      "furkan",
+      "الفرقان",
+      "فرقان"
+    ],
+    "meaning": "The Criterion Between Truth and Falsehood",
+    "quran_ref": "Surah Al-Furqan 25:1 — 'Blessed is He who sent down the Criterion (Al-Furqan) upon His Servant that he may be to the worlds a warner.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Named Al-Furqan because it decisively distinguishes truth from falsehood."
+  },
+  {
+    "name_id": 3,
+    "grid_position": 3,
+    "arabic": "الْكِتَابُ",
+    "transliteration": "Al-Kitab",
+    "aliases": [
+      "al kitab",
+      "kitab",
+      "kitaab",
+      "الكتاب",
+      "كتاب"
+    ],
+    "meaning": "The Divinely Preserved Scripture",
+    "quran_ref": "Surah Al-Baqarah 2:2 — 'This is the Book (Al-Kitab) about which there is no doubt, a guidance for those conscious of Allah.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Signifies gathering and preserving divine knowledge in written and recited form."
+  },
+  {
+    "name_id": 4,
+    "grid_position": 4,
+    "arabic": "الذِّكْرُ",
+    "transliteration": "Adh-Dhikr",
+    "aliases": [
+      "adh dhikr",
+      "az zikr",
+      "dhikr",
+      "zikr",
+      "al dhikr",
+      "الذكر",
+      "ذكر"
+    ],
+    "meaning": "The Noble Reminder",
+    "quran_ref": "Surah Al-Hijr 15:9 — 'Indeed, it is We who sent down the Reminder (Adh-Dhikr), and indeed, We will be its guardian.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Both an awakening reminder for hearts and an honor (dhikr) for those who uphold it."
+  },
+  {
+    "name_id": 5,
+    "grid_position": 5,
+    "arabic": "التَّنْزِيلُ",
+    "transliteration": "At-Tanzil",
+    "aliases": [
+      "at tanzil",
+      "tanzil",
+      "tanzeel",
+      "al tanzil",
+      "التنزيل",
+      "تنزيل"
+    ],
+    "meaning": "The Gradual Revelation Sent From Above",
+    "quran_ref": "Surah Ash-Shu'ara 26:192 — 'And indeed, it is the revelation (Tanzil) of the Lord of the worlds.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Affirms that the Quran descended from Allah Most High, revealed stage by stage."
+  },
+  {
+    "name_id": 6,
+    "grid_position": 6,
+    "arabic": "النُّورُ",
+    "transliteration": "An-Nur",
+    "aliases": [
+      "an nur",
+      "al nur",
+      "nur",
+      "noor",
+      "النور",
+      "نور"
+    ],
+    "meaning": "The Illuminating Light",
+    "quran_ref": "Surah An-Nisa 4:174 — 'O mankind, there has come to you a conclusive proof from your Lord, and We have sent down to you a clear Light (Nuran Mubina).'",
+    "hadith_ref": "Classical Asma al-Qur'an — Illuminates the path of faith and dispels the darkness of doubt and ignorance."
+  },
+  {
+    "name_id": 7,
+    "grid_position": 7,
+    "arabic": "الْهُدَىٰ",
+    "transliteration": "Al-Huda",
+    "aliases": [
+      "al huda",
+      "huda",
+      "hudaa",
+      "الهدى",
+      "هدى"
+    ],
+    "meaning": "The Unerring Guidance",
+    "quran_ref": "Surah Yunus 10:57 — 'There has come to you instruction from your Lord and healing for what is in the breasts and guidance (Huda) and mercy for the believers.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Guides humanity safely to what pleases Allah in this life and the Hereafter."
+  },
+  {
+    "name_id": 8,
+    "grid_position": 8,
+    "arabic": "الرَّحْمَةُ",
+    "transliteration": "Ar-Rahmah",
+    "aliases": [
+      "ar rahmah",
+      "al rahmah",
+      "rahmah",
+      "rahma",
+      "الرحمة",
+      "رحمة"
+    ],
+    "meaning": "The Divine Mercy",
+    "quran_ref": "Surah Al-Isra 17:82 — 'And We send down of the Qur'an that which is healing and mercy (Rahmah) for the believers.'",
+    "hadith_ref": "Classical Asma al-Qur'an — A manifestation of Allah's vast mercy to all creation."
+  },
+  {
+    "name_id": 9,
+    "grid_position": 9,
+    "arabic": "الشِّفَاءُ",
+    "transliteration": "Ash-Shifa'",
+    "aliases": [
+      "ash shifa",
+      "al shifa",
+      "shifa",
+      "shifaa",
+      "الشفاء",
+      "شفاء"
+    ],
+    "meaning": "The Healing for Hearts",
+    "quran_ref": "Surah Fussilat 41:44 — 'Say: It is, for those who believe, a guidance and a healing (Shifa').'",
+    "hadith_ref": "Classical Asma al-Qur'an — Heals spiritual ailments of doubt, hypocrisy, and grief within the chest."
+  },
+  {
+    "name_id": 10,
+    "grid_position": 10,
+    "arabic": "الْمَوْعِظَةُ",
+    "transliteration": "Al-Maw'izah",
+    "aliases": [
+      "al mawizah",
+      "mawizah",
+      "maw'izah",
+      "mauizah",
+      "الموعظة",
+      "موعظة"
+    ],
+    "meaning": "The Heart-Softening Exhortation",
+    "quran_ref": "Surah Ali 'Imran 3:138 — 'This is a clear statement to the people and a guidance and exhortation (Maw'izah) for those conscious of Allah.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Gentle yet firm counsel that softens hearts toward righteousness."
+  },
+  {
+    "name_id": 11,
+    "grid_position": 11,
+    "arabic": "الْبَيَانُ",
+    "transliteration": "Al-Bayan",
+    "aliases": [
+      "al bayan",
+      "bayan",
+      "bayaan",
+      "البيان",
+      "بيان"
+    ],
+    "meaning": "The Clear Exposition",
+    "quran_ref": "Surah Ali 'Imran 3:138 — 'This is a clear exposition (Bayan) to mankind, and guidance and instruction for the God-conscious.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Clarifies divine laws, creed, and moral truths unmistakably."
+  },
+  {
+    "name_id": 12,
+    "grid_position": 12,
+    "arabic": "الْبُرْهَانُ",
+    "transliteration": "Al-Burhan",
+    "aliases": [
+      "al burhan",
+      "burhan",
+      "burhaan",
+      "البرهان",
+      "برهان"
+    ],
+    "meaning": "The Conclusive Proof",
+    "quran_ref": "Surah An-Nisa 4:174 — 'O mankind, there has come to you a conclusive proof (Burhan) from your Lord.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Shining, irrefutable evidence of divine truth."
+  },
+  {
+    "name_id": 13,
+    "grid_position": 13,
+    "arabic": "الْحَقُّ",
+    "transliteration": "Al-Haqq",
+    "aliases": [
+      "al haqq",
+      "haqq",
+      "haq",
+      "الحق",
+      "حق"
+    ],
+    "meaning": "The Infallible Truth",
+    "quran_ref": "Surah Al-Isra 17:105 — 'And with the Truth (Al-Haqq) We have sent it down, and with the Truth it has descended.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Untouched by falsehood from before it or behind it."
+  },
+  {
+    "name_id": 14,
+    "grid_position": 14,
+    "arabic": "الْمَجِيدُ",
+    "transliteration": "Al-Majid",
+    "aliases": [
+      "al majid",
+      "majid",
+      "majeed",
+      "المجيد",
+      "مجيد"
+    ],
+    "meaning": "The Glorious and Exalted",
+    "quran_ref": "Surah Qaf 50:1 — 'Qaf. By the Glorious Qur'an (Al-Qur'an Al-Majid).'",
+    "hadith_ref": "Classical Asma al-Qur'an — Vast in nobility, majesty, and timeless honor."
+  },
+  {
+    "name_id": 15,
+    "grid_position": 15,
+    "arabic": "الْكَرِيمُ",
+    "transliteration": "Al-Karim",
+    "aliases": [
+      "al karim",
+      "karim",
+      "kareem",
+      "الكريم",
+      "كريم"
+    ],
+    "meaning": "The Noble and Generous",
+    "quran_ref": "Surah Al-Waqi'ah 56:77 — 'Indeed, it is a Noble Qur'an (Qur'anun Karim).'",
+    "hadith_ref": "Classical Asma al-Qur'an — Overflowing with noble meanings and abundant blessings for its reciters."
+  },
+  {
+    "name_id": 16,
+    "grid_position": 16,
+    "arabic": "الْعَزِيزُ",
+    "transliteration": "Al-'Aziz",
+    "aliases": [
+      "al aziz",
+      "aziz",
+      "azeez",
+      "العزيز",
+      "عزيز"
+    ],
+    "meaning": "The Mighty and Invincible",
+    "quran_ref": "Surah Fussilat 41:41 — 'And indeed, it is an Invincible Book (Kitabun 'Aziz); falsehood cannot approach it.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Protected by Allah's might so none can alter or surpass it."
+  },
+  {
+    "name_id": 17,
+    "grid_position": 17,
+    "arabic": "الْحَكِيمُ",
+    "transliteration": "Al-Hakim",
+    "aliases": [
+      "al hakim",
+      "hakim",
+      "hakeem",
+      "الحكيم",
+      "حكيم"
+    ],
+    "meaning": "The All-Wise Book",
+    "quran_ref": "Surah Ya-Sin 36:2 — 'By the Wise Qur'an (Al-Qur'an Al-Hakim).'",
+    "hadith_ref": "Classical Asma al-Qur'an — Perfected in wisdom, rulings, and decisive eloquence."
+  },
+  {
+    "name_id": 18,
+    "grid_position": 18,
+    "arabic": "الْمُبَارَكُ",
+    "transliteration": "Al-Mubarak",
+    "aliases": [
+      "al mubarak",
+      "mubarak",
+      "mubaarak",
+      "المبارك",
+      "مبارك"
+    ],
+    "meaning": "The Abundantly Blessed",
+    "quran_ref": "Surah Sad 38:29 — 'This is a Blessed Book (Kitabun Mubarak) which We have revealed to you, that they might reflect upon its verses.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Every letter brings multiplied reward and lasting barakah."
+  },
+  {
+    "name_id": 19,
+    "grid_position": 19,
+    "arabic": "الْمُبِينُ",
+    "transliteration": "Al-Mubin",
+    "aliases": [
+      "al mubin",
+      "mubin",
+      "mubeen",
+      "المبين",
+      "مبين"
+    ],
+    "meaning": "The Manifest and Clarifying",
+    "quran_ref": "Surah Yusuf 12:1 — 'Alif, Lam, Ra. These are the verses of the Clear Book (Al-Kitab Al-Mubin).'",
+    "hadith_ref": "Classical Asma al-Qur'an — Clear in itself and making all matters of guidance clear."
+  },
+  {
+    "name_id": 20,
+    "grid_position": 20,
+    "arabic": "الْبُشْرَىٰ",
+    "transliteration": "Al-Bushra",
+    "aliases": [
+      "al bushra",
+      "bushra",
+      "bushraa",
+      "البشرى",
+      "بشرى"
+    ],
+    "meaning": "The Glad Tidings",
+    "quran_ref": "Surah An-Nahl 16:102 — 'To make firm those who believe and as guidance and glad tidings (Bushra) for the Muslims.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Heralds eternal joy and Paradise for sincere believers."
+  },
+  {
+    "name_id": 21,
+    "grid_position": 21,
+    "arabic": "حَبْلُ اللَّهِ",
+    "transliteration": "Hablullah",
+    "aliases": [
+      "hablullah",
+      "habl allah",
+      "al habl",
+      "habl",
+      "حبل الله",
+      "الحبل"
+    ],
+    "meaning": "The Firm Rope of Allah",
+    "quran_ref": "Surah Ali 'Imran 3:103 — 'And hold firmly to the Rope of Allah (Hablillah) all together and do not become divided.'",
+    "hadith_ref": "Sahih Muslim 2408 — 'The Book of Allah is the Rope of Allah; whoever holds fast to it is upon guidance.'"
+  },
+  {
+    "name_id": 22,
+    "grid_position": 22,
+    "arabic": "الرُّوحُ",
+    "transliteration": "Ar-Ruh",
+    "aliases": [
+      "ar ruh",
+      "al ruh",
+      "ruh",
+      "rooh",
+      "الروح",
+      "روح"
+    ],
+    "meaning": "The Life-Giving Spirit",
+    "quran_ref": "Surah Ash-Shura 42:52 — 'And thus We have revealed to you a Spirit (Ruhan) of Our command.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Gives spiritual life to hearts just as the soul gives life to the body."
+  },
+  {
+    "name_id": 23,
+    "grid_position": 23,
+    "arabic": "أَحْسَنُ الْحَدِيثِ",
+    "transliteration": "Ahsan al-Hadith",
+    "aliases": [
+      "ahsan al hadith",
+      "ahsan ul hadith",
+      "ahsan hadith",
+      "أحسن الحديث",
+      "احسن الحديث"
+    ],
+    "meaning": "The Best of All Speech",
+    "quran_ref": "Surah Az-Zumar 39:23 — 'Allah has sent down the Best of Speech (Ahsan al-Hadith): a consistent Book wherein is reiteration.'",
+    "hadith_ref": "Sahih al-Bukhari 6098 — 'Indeed, the truest speech is the Book of Allah.'"
+  },
+  {
+    "name_id": 24,
+    "grid_position": 24,
+    "arabic": "الْمَثَانِي",
+    "transliteration": "Al-Mathani",
+    "aliases": [
+      "al mathani",
+      "mathani",
+      "masani",
+      "المثاني",
+      "مثاني"
+    ],
+    "meaning": "The Oft-Repeated Pairs",
+    "quran_ref": "Surah Az-Zumar 39:23 — 'A Book of consistent, oft-repeated pairs (Kitaban Mutashabihan Mathani).'",
+    "hadith_ref": "Classical Asma al-Qur'an — Pairs promise with warning, mercy with justice, and is recited repeatedly without tiring."
+  },
+  {
+    "name_id": 25,
+    "grid_position": 25,
+    "arabic": "الْمُهَيْمِنُ",
+    "transliteration": "Al-Muhaymin",
+    "aliases": [
+      "al muhaymin",
+      "muhaymin",
+      "muhaimin",
+      "المهيمن",
+      "مهيمن"
+    ],
+    "meaning": "The Supreme Guardian Over Scriptures",
+    "quran_ref": "Surah Al-Ma'idah 5:48 — 'Confirming what came before it of the Scripture and a supreme guardian (Muhayminan) over it.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Preserves and testifies over all previous divine revelations."
+  },
+  {
+    "name_id": 26,
+    "grid_position": 26,
+    "arabic": "الْمُصَدِّقُ",
+    "transliteration": "Al-Musaddiq",
+    "aliases": [
+      "al musaddiq",
+      "musaddiq",
+      "musaddik",
+      "المصدق",
+      "مصدق"
+    ],
+    "meaning": "The Confirmer of Earlier Revelations",
+    "quran_ref": "Surah Al-An'am 6:92 — 'And this is a Book which We have sent down, blessed and confirming (Musaddiq) what was before it.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Confirms the original message of Tawhid brought by all Prophets."
+  },
+  {
+    "name_id": 27,
+    "grid_position": 27,
+    "arabic": "الْفَصْلُ",
+    "transliteration": "Al-Fasl",
+    "aliases": [
+      "al fasl",
+      "fasl",
+      "qawlun fasl",
+      "الفصل",
+      "فصل"
+    ],
+    "meaning": "The Decisive Word",
+    "quran_ref": "Surah At-Tariq 86:13-14 — 'Indeed, it is a decisive statement (Qawlun Fasl), and it is not amusement.'",
+    "hadith_ref": "Jami' at-Tirmidhi 2906 — 'It is a decisive Word, not jest.'"
+  },
+  {
+    "name_id": 28,
+    "grid_position": 28,
+    "arabic": "النَّبَأُ الْعَظِيمُ",
+    "transliteration": "An-Naba' al-'Azim",
+    "aliases": [
+      "an naba al azim",
+      "naba al azim",
+      "an naba",
+      "النبأ العظيم",
+      "النبأ"
+    ],
+    "meaning": "The Supreme Tidings",
+    "quran_ref": "Surah An-Naba 78:1-2 — 'About what are they asking one another? About the Supreme Tidings (An-Naba' al-'Azim).'",
+    "hadith_ref": "Tafsir Ibn Kathir & Al-Itqan — Mujahid and scholars explained An-Naba' al-'Azim as the Magnificent Quran."
+  },
+  {
+    "name_id": 29,
+    "grid_position": 29,
+    "arabic": "التَّذْكِرَةُ",
+    "transliteration": "At-Tadhkirah",
+    "aliases": [
+      "at tadhkirah",
+      "tadhkirah",
+      "tazkirah",
+      "al tadhkirah",
+      "التذكرة",
+      "تذكرة"
+    ],
+    "meaning": "The Awakening Admonition",
+    "quran_ref": "Surah Ta-Ha 20:2-3 — 'We have not sent down to you the Qur'an that you be distressed, but only as a reminder (Tadhkirah) for those who fear Allah.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Awakens heedless hearts to remember their Creator and the Last Day."
+  },
+  {
+    "name_id": 30,
+    "grid_position": 30,
+    "arabic": "الْعُرْوَةُ الْوُثْقَىٰ",
+    "transliteration": "Al-'Urwah al-Wuthqa",
+    "aliases": [
+      "al urwah al wuthqa",
+      "urwah al wuthqa",
+      "urwatul wuthqa",
+      "العروة الوثقى"
+    ],
+    "meaning": "The Unbreakable Handhold",
+    "quran_ref": "Surah Al-Baqarah 2:256 — 'Whoever believes in Allah has grasped the most trustworthy handhold (Al-'Urwah al-Wuthqa) with no break in it.'",
+    "hadith_ref": "Classical Asma al-Qur'an — The firmest anchor of faith that never snaps."
+  },
+  {
+    "name_id": 31,
+    "grid_position": 31,
+    "arabic": "الْبَشِيرُ",
+    "transliteration": "Al-Bashir",
+    "aliases": [
+      "al bashir",
+      "bashir",
+      "basheer",
+      "البشير",
+      "بشير"
+    ],
+    "meaning": "The Bringer of Good News",
+    "quran_ref": "Surah Fussilat 41:3-4 — 'A Book whose verses have been detailed, an Arabic Qur'an for a people who know, as a giver of good tidings (Bashiran) and a warner.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Delivers joyful news of Allah's forgiveness and reward."
+  },
+  {
+    "name_id": 32,
+    "grid_position": 32,
+    "arabic": "النَّذِيرُ",
+    "transliteration": "An-Nadhir",
+    "aliases": [
+      "an nadhir",
+      "al nadhir",
+      "nadhir",
+      "nazeer",
+      "nadheer",
+      "النذير",
+      "نذير"
+    ],
+    "meaning": "The Clear Warner",
+    "quran_ref": "Surah Fussilat 41:4 — 'As a giver of glad tidings and a warner (Nadhiran); yet most of them turn away.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Warns clearly against injustice, heedlessness, and accountability."
+  },
+  {
+    "name_id": 33,
+    "grid_position": 33,
+    "arabic": "الْقَيِّمُ",
+    "transliteration": "Al-Qayyim",
+    "aliases": [
+      "al qayyim",
+      "qayyim",
+      "qayim",
+      "القيم",
+      "قيم"
+    ],
+    "meaning": "The Upright and Straight",
+    "quran_ref": "Surah Al-Kahf 18:1-2 — 'Praise to Allah, who has sent down upon His Servant the Book and has not made therein any deviance — Straight (Qayyiman).'",
+    "hadith_ref": "Classical Asma al-Qur'an — Perfectly balanced, upright, and establishing justice."
+  },
+  {
+    "name_id": 34,
+    "grid_position": 34,
+    "arabic": "الْوَحْيُ",
+    "transliteration": "Al-Wahy",
+    "aliases": [
+      "al wahy",
+      "wahy",
+      "wahi",
+      "الوحي",
+      "وحي"
+    ],
+    "meaning": "The Divine Inspiration",
+    "quran_ref": "Surah Al-Anbiya 21:45 — 'Say: I only warn you by the Divine Revelation (Al-Wahy).'",
+    "hadith_ref": "Classical Asma al-Qur'an — Pure divine revelation communicated through the Angel Jibril."
+  },
+  {
+    "name_id": 35,
+    "grid_position": 35,
+    "arabic": "الْحِكْمَةُ",
+    "transliteration": "Al-Hikmah",
+    "aliases": [
+      "al hikmah",
+      "hikmah",
+      "hikma",
+      "الحكمة",
+      "حكمة"
+    ],
+    "meaning": "The Consummate Wisdom",
+    "quran_ref": "Surah Al-Qamar 54:5 — 'Consummate wisdom (Hikmatun Balighah) — though warnings do not avail the heedless.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Profound divine wisdom guiding human thought, ethics, and law."
+  },
+  {
+    "name_id": 36,
+    "grid_position": 36,
+    "arabic": "الْعَلِيُّ",
+    "transliteration": "Al-'Aliyy",
+    "aliases": [
+      "al aliyy",
+      "al ali",
+      "aliyy",
+      "ali",
+      "العلي",
+      "علي"
+    ],
+    "meaning": "The Sublime and Exalted",
+    "quran_ref": "Surah Az-Zukhruf 43:4 — 'And indeed it is, in the Mother of the Book with Us, truly exalted ('Aliyyun) and full of wisdom.'",
+    "hadith_ref": "Classical Asma al-Qur'an — Sublime in rank, eloquence, and heavenly preservation."
+  }
+]

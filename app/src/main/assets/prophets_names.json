@@ -1,0 +1,262 @@
+[
+  {
+    "name_id": 1,
+    "grid_position": 1,
+    "arabic": "آدَم",
+    "transliteration": "Adam",
+    "aliases": ["adam", "adam alayhis salam", "nabi adam", "آدم"],
+    "meaning": "First Human & Prophet",
+    "quran_ref": "Surah Al-Baqarah 2:31 — 'And He taught Adam the names — all of them.'",
+    "hadith_ref": "Sahih Muslim 194 — First of mankind and the first Prophet."
+  },
+  {
+    "name_id": 2,
+    "grid_position": 2,
+    "arabic": "شَيْث",
+    "transliteration": "Sheeth",
+    "aliases": ["sheeth", "sheesh", "shith", "seth", "شيث"],
+    "meaning": "Seth (Gift of Allah)",
+    "quran_ref": "Mentioned in classical Islamic history & Hadith",
+    "hadith_ref": "Ibn Hibban 361 — Prophet Sheeth (alayhis salam), son of Adam."
+  },
+  {
+    "name_id": 3,
+    "grid_position": 3,
+    "arabic": "إِدْرِيس",
+    "transliteration": "Idris",
+    "aliases": ["idris", "idrees", "enoch", "إدريس"],
+    "meaning": "Enoch (The Studious)",
+    "quran_ref": "Surah Maryam 19:56 — 'And mention in the Book, Idrees. Indeed, he was a man of truth and a prophet.'",
+    "hadith_ref": "Sahih al-Bukhari 3207 — Met by the Prophet ﷺ in the fourth heaven."
+  },
+  {
+    "name_id": 4,
+    "grid_position": 4,
+    "arabic": "نُوح",
+    "transliteration": "Nuh",
+    "aliases": ["nuh", "nooh", "noah", "نوح"],
+    "meaning": "Noah (Messenger of Patience)",
+    "quran_ref": "Surah Nuh 71:1 — 'Indeed, We sent Noah to his people.'",
+    "hadith_ref": "Sahih al-Bukhari 4712 — First Messenger sent to the people of the earth."
+  },
+  {
+    "name_id": 5,
+    "grid_position": 5,
+    "arabic": "هُود",
+    "transliteration": "Hud",
+    "aliases": ["hud", "hood", "heber", "هود"],
+    "meaning": "Heber (Sent to 'Ad)",
+    "quran_ref": "Surah Hud 11:50 — 'And to 'Ad [We sent] their brother Hud.'",
+    "hadith_ref": "Classical Tafsir — Prophet sent to the people of 'Ad."
+  },
+  {
+    "name_id": 6,
+    "grid_position": 6,
+    "arabic": "صَالِح",
+    "transliteration": "Salih",
+    "aliases": ["salih", "saleh", "saalih", "صالح"],
+    "meaning": "Salih (Sent to Thamud)",
+    "quran_ref": "Surah Al-A'raf 7:73 — 'And to Thamud [We sent] their brother Salih.'",
+    "hadith_ref": "Sahih al-Bukhari 3380 — Prophet sent to Thamud with the she-camel sign."
+  },
+  {
+    "name_id": 7,
+    "grid_position": 7,
+    "arabic": "إِبْرَاهِيم",
+    "transliteration": "Ibrahim",
+    "aliases": ["ibrahim", "ibraheem", "abraham", "khalilullah", "إبراهيم"],
+    "meaning": "Abraham (Khalilullah)",
+    "quran_ref": "Surah An-Nisa 4:125 — 'And Allah took Abraham as an intimate friend.'",
+    "hadith_ref": "Sahih al-Bukhari 3355 — Father of the Prophets."
+  },
+  {
+    "name_id": 8,
+    "grid_position": 8,
+    "arabic": "لُوط",
+    "transliteration": "Lut",
+    "aliases": ["lut", "loot", "lot", "لوط"],
+    "meaning": "Lot",
+    "quran_ref": "Surah Al-An'am 6:86 — 'And Ishmael and Elisha and Jonah and Lot — and all [of them] We preferred over the worlds.'",
+    "hadith_ref": "Sahih al-Bukhari 3372 — Prophet Lut (alayhis salam)."
+  },
+  {
+    "name_id": 9,
+    "grid_position": 9,
+    "arabic": "إِسْمَاعِيل",
+    "transliteration": "Ismail",
+    "aliases": ["ismail", "ismaeel", "ishmael", "إسماعيل"],
+    "meaning": "Ishmael",
+    "quran_ref": "Surah Maryam 19:54 — 'And mention in the Book, Ishmael. Indeed, he was true to his promise.'",
+    "hadith_ref": "Sahih al-Bukhari 3364 — Built the Ka'bah with Ibrahim."
+  },
+  {
+    "name_id": 10,
+    "grid_position": 10,
+    "arabic": "إِسْحَاق",
+    "transliteration": "Ishaq",
+    "aliases": ["ishaq", "ishaaq", "isaac", "إسحاق"],
+    "meaning": "Isaac",
+    "quran_ref": "Surah As-Saffat 37:112 — 'And We gave him good tidings of Isaac, a prophet from among the righteous.'",
+    "hadith_ref": "Sahih al-Bukhari 3382 — Son of Ibrahim (alayhis salam)."
+  },
+  {
+    "name_id": 11,
+    "grid_position": 11,
+    "arabic": "يَعْقُوب",
+    "transliteration": "Yaqub",
+    "aliases": ["yaqub", "yaqoob", "jacob", "israel", "يعقوب"],
+    "meaning": "Jacob (Israel)",
+    "quran_ref": "Surah Al-Baqarah 2:133 — 'Or were you witnesses when death approached Jacob...'",
+    "hadith_ref": "Sahih al-Bukhari 3382 — The noble son of the noble."
+  },
+  {
+    "name_id": 12,
+    "grid_position": 12,
+    "arabic": "يُوسُف",
+    "transliteration": "Yusuf",
+    "aliases": ["yusuf", "yousuf", "yousaf", "joseph", "يوسف"],
+    "meaning": "Joseph",
+    "quran_ref": "Surah Yusuf 12:4 — '[Of these stories mention] when Joseph said to his father...'",
+    "hadith_ref": "Sahih al-Bukhari 3382 — Yusuf ibn Yaqub ibn Ishaq ibn Ibrahim."
+  },
+  {
+    "name_id": 13,
+    "grid_position": 13,
+    "arabic": "أَيُّوب",
+    "transliteration": "Ayyub",
+    "aliases": ["ayyub", "ayoub", "ayub", "job", "أيوب"],
+    "meaning": "Job (Exemplar of Patience)",
+    "quran_ref": "Surah Al-Anbiya 21:83 — 'And [mention] Job, when he called to his Lord...'",
+    "hadith_ref": "Sahih al-Bukhari 3391 — Prophet Ayyub (alayhis salam)."
+  },
+  {
+    "name_id": 14,
+    "grid_position": 14,
+    "arabic": "شُعَيْب",
+    "transliteration": "Shu'ayb",
+    "aliases": ["shuayb", "shuaib", "shu'ayb", "jethro", "شعيب"],
+    "meaning": "Jethro (Orator of the Prophets)",
+    "quran_ref": "Surah Al-A'raf 7:85 — 'And to [the people of] Madyan [We sent] their brother Shu'ayb.'",
+    "hadith_ref": "Classical Tafsir — Sent to the people of Madyan."
+  },
+  {
+    "name_id": 15,
+    "grid_position": 15,
+    "arabic": "مُوسَىٰ",
+    "transliteration": "Musa",
+    "aliases": ["musa", "moosa", "moses", "kalimullah", "موسى"],
+    "meaning": "Moses (Kalimullah)",
+    "quran_ref": "Surah An-Nisa 4:164 — 'And Allah spoke to Moses with [direct] speech.'",
+    "hadith_ref": "Sahih al-Bukhari 3407 — Most frequently mentioned Prophet in the Quran."
+  },
+  {
+    "name_id": 16,
+    "grid_position": 16,
+    "arabic": "هَارُون",
+    "transliteration": "Harun",
+    "aliases": ["harun", "haroon", "aaron", "هارون"],
+    "meaning": "Aaron",
+    "quran_ref": "Surah Maryam 19:53 — 'And We gave him out of Our mercy his brother Aaron as a prophet.'",
+    "hadith_ref": "Sahih al-Bukhari 3207 — Brother and helper of Musa."
+  },
+  {
+    "name_id": 17,
+    "grid_position": 17,
+    "arabic": "ذُو الْكِفْل",
+    "transliteration": "Dhul-Kifl",
+    "aliases": ["dhul kifl", "dhulkifl", "zul kifl", "zulkifl", "ezekiel", "ذو الكفل"],
+    "meaning": "Ezekiel",
+    "quran_ref": "Surah Al-Anbiya 21:85 — 'And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient.'",
+    "hadith_ref": "Classical Tafsir — Among the patient and righteous Prophets."
+  },
+  {
+    "name_id": 18,
+    "grid_position": 18,
+    "arabic": "دَاوُد",
+    "transliteration": "Dawud",
+    "aliases": ["dawud", "dawood", "daud", "david", "داود"],
+    "meaning": "David",
+    "quran_ref": "Surah Sad 38:17 — 'And remember Our servant David, the possessor of strength.'",
+    "hadith_ref": "Sahih al-Bukhari 3418 — Given the Zabur (Psalms)."
+  },
+  {
+    "name_id": 19,
+    "grid_position": 19,
+    "arabic": "سُلَيْمَان",
+    "transliteration": "Sulayman",
+    "aliases": ["sulayman", "sulaiman", "suleiman", "solomon", "سليمان"],
+    "meaning": "Solomon",
+    "quran_ref": "Surah An-Naml 27:16 — 'And Solomon inherited David.'",
+    "hadith_ref": "Sahih al-Bukhari 3424 — Prophet-King given command over wind and jinn."
+  },
+  {
+    "name_id": 20,
+    "grid_position": 20,
+    "arabic": "إِلْيَاس",
+    "transliteration": "Ilyas",
+    "aliases": ["ilyas", "ilyaas", "elijah", "elias", "إلياس"],
+    "meaning": "Elijah",
+    "quran_ref": "Surah As-Saffat 37:123 — 'And indeed, Elias was from among the messengers.'",
+    "hadith_ref": "Classical Tafsir — Sent to the people of Ba'labakk."
+  },
+  {
+    "name_id": 21,
+    "grid_position": 21,
+    "arabic": "الْيَسَع",
+    "transliteration": "Al-Yasa",
+    "aliases": ["al yasa", "alyasa", "yasa", "elisha", "اليسع"],
+    "meaning": "Elisha",
+    "quran_ref": "Surah Sad 38:48 — 'And remember Ishmael, Elisha and Dhul-Kifl, and all are among the outstanding.'",
+    "hadith_ref": "Classical Tafsir — Successor to Prophet Ilyas."
+  },
+  {
+    "name_id": 22,
+    "grid_position": 22,
+    "arabic": "يُونُس",
+    "transliteration": "Yunus",
+    "aliases": ["yunus", "younus", "jonah", "dhun nun", "يونس"],
+    "meaning": "Jonah (Dhun-Nun)",
+    "quran_ref": "Surah As-Saffat 37:139 — 'And indeed, Jonah was among the messengers.'",
+    "hadith_ref": "Sahih al-Bukhari 3412 — Prophet Yunus ibn Matta."
+  },
+  {
+    "name_id": 23,
+    "grid_position": 23,
+    "arabic": "زَكَرِيَّا",
+    "transliteration": "Zakariyya",
+    "aliases": ["zakariyya", "zakariya", "zakaria", "zechariah", "zachariah", "زكريا"],
+    "meaning": "Zechariah",
+    "quran_ref": "Surah Maryam 19:2 — '[This is] a mention of the mercy of your Lord to His servant Zechariah.'",
+    "hadith_ref": "Sahih Muslim 2379 — Guardian of Maryam and father of Yahya."
+  },
+  {
+    "name_id": 24,
+    "grid_position": 24,
+    "arabic": "يَحْيَىٰ",
+    "transliteration": "Yahya",
+    "aliases": ["yahya", "yahyaa", "john", "john the baptist", "يحيى"],
+    "meaning": "John the Baptist",
+    "quran_ref": "Surah Maryam 19:7 — 'O Zechariah, indeed We give you good tidings of a boy whose name will be John.'",
+    "hadith_ref": "Sahih al-Bukhari 3207 — Met in the second heaven with Isa."
+  },
+  {
+    "name_id": 25,
+    "grid_position": 25,
+    "arabic": "عِيسَىٰ",
+    "transliteration": "Isa",
+    "aliases": ["isa", "eesa", "eisa", "jesus", "masih", "عيسى"],
+    "meaning": "Jesus (Al-Masih)",
+    "quran_ref": "Surah Al-Imran 3:45 — 'His name will be the Messiah, Jesus, the son of Mary.'",
+    "hadith_ref": "Sahih al-Bukhari 3448 — Messenger of Allah and His Word."
+  },
+  {
+    "name_id": 26,
+    "grid_position": 26,
+    "arabic": "مُحَمَّد",
+    "transliteration": "Muhammad ﷺ",
+    "aliases": ["muhammad", "mohammad", "mohammed", "ahmad", "محمد"],
+    "meaning": "Seal of the Prophets ﷺ",
+    "quran_ref": "Surah Al-Ahzab 33:40 — 'Muhammad is... the Messenger of Allah and last of the prophets.'",
+    "hadith_ref": "Sahih al-Bukhari 3535 — Khatam an-Nabiyyin (Seal of the Prophets)."
+  }
+]

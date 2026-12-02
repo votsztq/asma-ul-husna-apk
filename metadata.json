@@ -1,0 +1,6 @@
+{
+  "name": "learn-it",
+  "description": "Learn-It — 100% offline spontaneous free-recall assessment, fixed-circle recall maps, bundled pronunciation audio, and 50-Hadith reader for the 99 Names of Allah, 99 Names of Prophet Muhammad ﷺ, and 114 Surahs of the Holy Quran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

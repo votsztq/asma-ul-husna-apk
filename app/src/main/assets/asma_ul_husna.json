@@ -1,0 +1,1018 @@
+[
+  {
+    "name_id": 1,
+    "grid_position": 1,
+    "arabic": "الرَّحْمَٰنُ",
+    "transliteration": "Ar-Rahman",
+    "aliases": ["ar rahman", "al rahman", "rahman", "rahmaan", "ar-rahmaan", "الرحمن", "رحمن", "الرحمان"],
+    "meaning": "The Most or Entirely Merciful",
+    "quran_ref": "Surah Al-Fatihah 1:3 — 'The Entirely Merciful, the Especially Merciful.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — 'Allah has ninety-nine Names, one hundred less one; whoever enumerates them will enter Paradise.'"
+  },
+  {
+    "name_id": 2,
+    "grid_position": 2,
+    "arabic": "الرَّحِيمُ",
+    "transliteration": "Ar-Raheem",
+    "aliases": ["ar raheem", "ar rahim", "al rahim", "raheem", "rahim", "الرحيم", "رحيم"],
+    "meaning": "The Bestower of Mercy",
+    "quran_ref": "Surah Al-Ahzab 33:43 — 'And ever is He, to the believers, Merciful.'",
+    "hadith_ref": "Sahih al-Bukhari 5999 — 'Allah is more merciful to His servants than a mother is to her child.'"
+  },
+  {
+    "name_id": 3,
+    "grid_position": 3,
+    "arabic": "الْمَلِكُ",
+    "transliteration": "Al-Malik",
+    "aliases": ["al malik", "malik", "maleek", "al-malek", "الملك", "ملك"],
+    "meaning": "The King and Owner of Dominion",
+    "quran_ref": "Surah Al-Hashr 59:23 — 'He is Allah, other than whom there is no deity, the Sovereign, the Pure.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 4,
+    "grid_position": 4,
+    "arabic": "الْقُدُّوسُ",
+    "transliteration": "Al-Quddus",
+    "aliases": ["al quddus", "al quddoos", "quddus", "quddoos", "kuddus", "القدوس", "قدوس"],
+    "meaning": "The Absolutely Pure",
+    "quran_ref": "Surah Al-Jumu'ah 62:1 — 'Whatever is in the heavens and whatever is on the earth is exalting Allah, the Sovereign, the Pure.'",
+    "hadith_ref": "Sahih Muslim 487 — The Prophet (peace be upon him) praised Allah in bowing and prostration: 'Subbuhun Quddusun, Rabb al-Mala'ikati war-Ruh.'"
+  },
+  {
+    "name_id": 5,
+    "grid_position": 5,
+    "arabic": "السَّلَامُ",
+    "transliteration": "As-Salam",
+    "aliases": ["as salam", "as salaam", "al salam", "salam", "salaam", "السلام", "سلام"],
+    "meaning": "The Perfection and Giver of Peace",
+    "quran_ref": "Surah Al-Hashr 59:23 — 'The Sovereign, the Pure, the Perfection.'",
+    "hadith_ref": "Sahih Muslim 591 — After prayer the Prophet said: 'Allahumma Antas-Salam wa minkas-salam.'"
+  },
+  {
+    "name_id": 6,
+    "grid_position": 6,
+    "arabic": "الْمُؤْمِنُ",
+    "transliteration": "Al-Mu'min",
+    "aliases": ["al mumin", "al mo'min", "al momin", "mumin", "momin", "mu'min", "al-mu'min", "المؤمن", "مؤمن", "المومن", "مومن"],
+    "meaning": "The One Who Gives Emaan and Security",
+    "quran_ref": "Surah Al-Hashr 59:23 — 'The Perfection, the Bestower of Faith, the Overseer.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 7,
+    "grid_position": 7,
+    "arabic": "الْمُهَيْمِنُ",
+    "transliteration": "Al-Muhaymin",
+    "aliases": ["al muhaymin", "al muhaimin", "muhaymin", "muhaimin", "المهيمن", "مهيمن"],
+    "meaning": "The Guardian, The Witness, The Overseer",
+    "quran_ref": "Surah Al-Hashr 59:23 — 'The Bestower of Faith, the Overseer, the Exalted in Might.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 8,
+    "grid_position": 8,
+    "arabic": "الْعَزِيزُ",
+    "transliteration": "Al-Aziz",
+    "aliases": ["al aziz", "al azeez", "aziz", "azeez", "العزيز", "عزيز"],
+    "meaning": "The All Mighty",
+    "quran_ref": "Surah Al-Hashr 59:23 — 'The Exalted in Might, the Compeller, the Superior.'",
+    "hadith_ref": "Sahih al-Bukhari 7392 — Referenced in supplications invoking Allah's might and honor."
+  },
+  {
+    "name_id": 9,
+    "grid_position": 9,
+    "arabic": "الْجَبَّارُ",
+    "transliteration": "Al-Jabbar",
+    "aliases": ["al jabbar", "al jabbaar", "jabbar", "jabbaar", "الجبار", "جبار"],
+    "meaning": "The Compeller, The Restorer",
+    "quran_ref": "Surah Al-Hashr 59:23 — 'The Exalted in Might, the Compeller, the Superior.'",
+    "hadith_ref": "Sunan Abi Dawud 873 — The Prophet glorified 'the Possessor of might, sovereignty, magnificence, and majesty.'"
+  },
+  {
+    "name_id": 10,
+    "grid_position": 10,
+    "arabic": "الْمُتَكَبِّرُ",
+    "transliteration": "Al-Mutakabbir",
+    "aliases": ["al mutakabbir", "mutakabbir", "mutakabir", "المتكبر", "متكبر"],
+    "meaning": "The Supreme, The Majestic",
+    "quran_ref": "Surah Al-Hashr 59:23 — 'The Compeller, the Superior. Exalted is Allah above whatever they associate with Him.'",
+    "hadith_ref": "Sahih Muslim 2620 — Hadith Qudsi: 'Pride is My cloak and greatness is My lower garment.'"
+  },
+  {
+    "name_id": 11,
+    "grid_position": 11,
+    "arabic": "الْخَالِقُ",
+    "transliteration": "Al-Khaliq",
+    "aliases": ["al khaliq", "al khaaliq", "khaliq", "khalik", "الخالق", "خالق"],
+    "meaning": "The Creator, The Maker",
+    "quran_ref": "Surah Al-Hashr 59:24 — 'He is Allah, the Creator, the Inventor, the Fashioner.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 12,
+    "grid_position": 12,
+    "arabic": "الْبَارِئُ",
+    "transliteration": "Al-Bari",
+    "aliases": ["al bari", "al baari", "al bari'", "bari", "baari", "البارئ", "بارئ", "الباري"],
+    "meaning": "The Originator, The Evolver",
+    "quran_ref": "Surah Al-Hashr 59:24 — 'He is Allah, the Creator, the Inventor, the Fashioner.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 13,
+    "grid_position": 13,
+    "arabic": "الْمُصَوِّرُ",
+    "transliteration": "Al-Musawwir",
+    "aliases": ["al musawwir", "al musawir", "musawwir", "musawir", "المصور", "مصور"],
+    "meaning": "The Fashioner",
+    "quran_ref": "Surah Al-Hashr 59:24 — 'To Him belong the best names.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 14,
+    "grid_position": 14,
+    "arabic": "الْغَفَّارُ",
+    "transliteration": "Al-Ghaffar",
+    "aliases": ["al ghaffar", "al gaffar", "ghaffar", "ghafaar", "gaffar", "الغفار", "غفار"],
+    "meaning": "The All- and Oft-Forgiving",
+    "quran_ref": "Surah Ta-Ha 20:82 — 'Indeed, I am the Perpetual Forgiver of whoever repents and believes.'",
+    "hadith_ref": "Sahih al-Bukhari 6307 — The Prophet sought Allah's forgiveness more than seventy times daily."
+  },
+  {
+    "name_id": 15,
+    "grid_position": 15,
+    "arabic": "الْقَهَّارُ",
+    "transliteration": "Al-Qahhar",
+    "aliases": ["al qahhar", "al qahaar", "qahhar", "kahhar", "القهار", "قهار"],
+    "meaning": "The Subduer, The Ever-Dominating",
+    "quran_ref": "Surah Ar-Ra'd 13:16 — 'And He is the One, the Prevailing.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 16,
+    "grid_position": 16,
+    "arabic": "الْوَهَّابُ",
+    "transliteration": "Al-Wahhab",
+    "aliases": ["al wahhab", "al wahhaab", "wahhab", "wahab", "الوهاب", "وهاب"],
+    "meaning": "The Giver of Gifts",
+    "quran_ref": "Surah Ali 'Imran 3:8 — 'And grant us from Yourself mercy. Indeed, You are the Bestower.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 17,
+    "grid_position": 17,
+    "arabic": "الرَّزَّاقُ",
+    "transliteration": "Ar-Razzaq",
+    "aliases": ["ar razzaq", "al razzaq", "razzaq", "razaq", "razzak", "الرزاق", "رزاق"],
+    "meaning": "The Provider",
+    "quran_ref": "Surah Adh-Dhariyat 51:58 — 'Indeed, it is Allah who is the [continual] Provider, the firm possessor of strength.'",
+    "hadith_ref": "Sunan Abi Dawud 3451 — 'Indeed Allah is the Setter of prices, the Withholder, the Extender, the Provider.'"
+  },
+  {
+    "name_id": 18,
+    "grid_position": 18,
+    "arabic": "الْفَتَّاحُ",
+    "transliteration": "Al-Fattah",
+    "aliases": ["al fattah", "al fattaah", "fattah", "fatah", "الفتاح", "فتاح"],
+    "meaning": "The Opener, The Judge",
+    "quran_ref": "Surah Saba 34:26 — 'Our Lord will bring us together; then He will judge between us in truth. And He is the Knowing Judge.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 19,
+    "grid_position": 19,
+    "arabic": "الْعَلِيمُ",
+    "transliteration": "Al-'Aleem",
+    "aliases": ["al aleem", "al alim", "aleem", "alim", "العليم", "عليم"],
+    "meaning": "The All-Knowing, The Omniscient",
+    "quran_ref": "Surah Al-Baqarah 2:29 — 'And He is Knowing of all things.'",
+    "hadith_ref": "Sahih al-Bukhari 7391 — Invoked in prayers for guidance and knowledge."
+  },
+  {
+    "name_id": 20,
+    "grid_position": 20,
+    "arabic": "الْقَابِضُ",
+    "transliteration": "Al-Qabid",
+    "aliases": ["al qabid", "al qaabid", "qabid", "kabid", "qabidh", "القابض", "قابض"],
+    "meaning": "The Withholder",
+    "quran_ref": "Surah Al-Baqarah 2:245 — 'And it is Allah who withholds and grants abundance.'",
+    "hadith_ref": "Sunan Abi Dawud 3451 — 'Indeed Allah is the Withholder (Al-Qabid), the Extender (Al-Basit).'"
+  },
+  {
+    "name_id": 21,
+    "grid_position": 21,
+    "arabic": "الْبَاسِطُ",
+    "transliteration": "Al-Basit",
+    "aliases": ["al basit", "al baasit", "basit", "baasit", "الباسط", "باسط"],
+    "meaning": "The Extender",
+    "quran_ref": "Surah Ash-Shuraa 42:12 — 'He extends provision for whom He wills and restricts it.'",
+    "hadith_ref": "Sunan Abi Dawud 3451 — 'Indeed Allah is the Withholder, the Extender, the Provider.'"
+  },
+  {
+    "name_id": 22,
+    "grid_position": 22,
+    "arabic": "الْخَافِضُ",
+    "transliteration": "Al-Khafid",
+    "aliases": ["al khafid", "al khaafid", "khafid", "khafidh", "الخافض", "خافض"],
+    "meaning": "The Reducer, The Abaser",
+    "quran_ref": "Surah Al-Waqi'ah 56:3 — 'It will bring down [some] and raise up [others].'",
+    "hadith_ref": "Sahih Muslim 179 — 'He lowers the scale and raises it.'"
+  },
+  {
+    "name_id": 23,
+    "grid_position": 23,
+    "arabic": "الرَّافِعُ",
+    "transliteration": "Ar-Rafi'",
+    "aliases": ["ar rafi", "al rafi", "rafi", "raafi", "rafee", "الرافع", "رافع"],
+    "meaning": "The Exalter, The Elevator",
+    "quran_ref": "Surah Al-Mujadila 58:11 — 'Allah will raise those who have believed among you and those who were given knowledge, by degrees.'",
+    "hadith_ref": "Sahih Muslim 179 — 'He lowers the scale and raises it.'"
+  },
+  {
+    "name_id": 24,
+    "grid_position": 24,
+    "arabic": "الْمُعِزُّ",
+    "transliteration": "Al-Mu'izz",
+    "aliases": ["al muizz", "al muiz", "al moiz", "muizz", "muiz", "moiz", "moizz", "المعز", "معز"],
+    "meaning": "The Honourer, The Bestower of Honor",
+    "quran_ref": "Surah Ali 'Imran 3:26 — 'You honor whom You will and You humble whom You will.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 25,
+    "grid_position": 25,
+    "arabic": "الْمُذِلُّ",
+    "transliteration": "Al-Mudhill",
+    "aliases": ["al mudhill", "al mudhil", "al muzill", "al muzil", "mudhill", "mudhil", "muzill", "muzil", "المذل", "مذل"],
+    "meaning": "The Dishonourer, The Humiliator",
+    "quran_ref": "Surah Ali 'Imran 3:26 — 'You honor whom You will and You humble whom You will.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 26,
+    "grid_position": 26,
+    "arabic": "السَّمِيعُ",
+    "transliteration": "As-Sami'",
+    "aliases": ["as sami", "as samee", "al sami", "sami", "samee", "السميع", "سميع"],
+    "meaning": "The All-Hearing",
+    "quran_ref": "Surah Ash-Shuraa 42:11 — 'There is nothing like unto Him, and He is the Hearing, the Seeing.'",
+    "hadith_ref": "Sahih al-Bukhari 2992 — 'You are calling upon One Who is All-Hearing and Near.'"
+  },
+  {
+    "name_id": 27,
+    "grid_position": 27,
+    "arabic": "الْبَصِيرُ",
+    "transliteration": "Al-Baseer",
+    "aliases": ["al baseer", "al basir", "baseer", "basir", "البصير", "بصير"],
+    "meaning": "The All-Seeing",
+    "quran_ref": "Surah Al-Isra 17:1 — 'Indeed, He is the Hearing, the Seeing.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 28,
+    "grid_position": 28,
+    "arabic": "الْحَكَمُ",
+    "transliteration": "Al-Hakam",
+    "aliases": ["al hakam", "hakam", "الحكم", "حكم"],
+    "meaning": "The Judge, The Giver of Justice",
+    "quran_ref": "Surah Al-An'am 6:114 — 'Then is it other than Allah I should seek as judge?'",
+    "hadith_ref": "Sunan Abi Dawud 4955 — 'Indeed Allah is Al-Hakam (the Judge), and to Him belongs judgment.'"
+  },
+  {
+    "name_id": 29,
+    "grid_position": 29,
+    "arabic": "الْعَدْلُ",
+    "transliteration": "Al-'Adl",
+    "aliases": ["al adl", "adl", "adal", "العدل", "عدل"],
+    "meaning": "The Utterly Just",
+    "quran_ref": "Surah Al-An'am 6:115 — 'And the word of your Lord has been fulfilled in truth and in justice.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 30,
+    "grid_position": 30,
+    "arabic": "اللَّطِيفُ",
+    "transliteration": "Al-Lateef",
+    "aliases": ["al lateef", "al latif", "lateef", "latif", "اللطيف", "لطيف"],
+    "meaning": "The Subtle One, The Most Gentle",
+    "quran_ref": "Surah Al-An'am 6:103 — 'And He is the Subtle, the Acquainted.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 31,
+    "grid_position": 31,
+    "arabic": "الْخَبِيرُ",
+    "transliteration": "Al-Khabeer",
+    "aliases": ["al khabeer", "al khabir", "khabeer", "khabir", "الخبير", "خبير"],
+    "meaning": "The Acquainted, The All-Aware",
+    "quran_ref": "Surah Al-Mulk 67:14 — 'Does He who created not know, while He is the Subtle, the Acquainted?'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 32,
+    "grid_position": 32,
+    "arabic": "الْحَلِيمُ",
+    "transliteration": "Al-Haleem",
+    "aliases": ["al haleem", "al halim", "haleem", "halim", "الحليم", "حليم"],
+    "meaning": "The Most Forbearing",
+    "quran_ref": "Surah Al-Baqarah 2:235 — 'And know that Allah is Forgiving and Forbearing.'",
+    "hadith_ref": "Sahih al-Bukhari 6346 — Supplication in distress: 'La ilaha illallahul-Azimul-Halim.'"
+  },
+  {
+    "name_id": 33,
+    "grid_position": 33,
+    "arabic": "الْعَظِيمُ",
+    "transliteration": "Al-'Azeem",
+    "aliases": ["al azeem", "al azim", "al adheem", "azeem", "azim", "adheem", "العظيم", "عظيم"],
+    "meaning": "The Magnificent, The Supreme",
+    "quran_ref": "Surah Al-Baqarah 2:255 — 'And He is the Most High, the Most Great.'",
+    "hadith_ref": "Sahih al-Bukhari 6406 — 'SubhanAllahi wa bihamdihi, SubhanAllahil-Azim.'"
+  },
+  {
+    "name_id": 34,
+    "grid_position": 34,
+    "arabic": "الْغَفُورُ",
+    "transliteration": "Al-Ghafoor",
+    "aliases": ["al ghafoor", "al ghafur", "ghafoor", "ghafur", "gafoor", "الغفور", "غفور"],
+    "meaning": "The Forgiving, The Exceedingly Forgiving",
+    "quran_ref": "Surah Az-Zumar 39:53 — 'Indeed, it is He who is the Forgiving, the Merciful.'",
+    "hadith_ref": "Sahih al-Bukhari 834 — Supplication taught to Abu Bakr: 'Indeed You are the Forgiving, the Merciful.'"
+  },
+  {
+    "name_id": 35,
+    "grid_position": 35,
+    "arabic": "الشَّكُورُ",
+    "transliteration": "Ash-Shakoor",
+    "aliases": ["ash shakoor", "ash shakur", "al shakur", "shakoor", "shakur", "الشكور", "شكور"],
+    "meaning": "The Most Appreciative",
+    "quran_ref": "Surah Fatir 35:30 — 'Indeed, He is Forgiving and Appreciative.'",
+    "hadith_ref": "Sahih al-Bukhari 2363 — Allah appreciated a man who gave water to a thirsty dog and forgave him."
+  },
+  {
+    "name_id": 36,
+    "grid_position": 36,
+    "arabic": "الْعَلِيُّ",
+    "transliteration": "Al-'Aliyy",
+    "aliases": ["al aliyy", "al ali", "aliyy", "ali", "العلي", "علي"],
+    "meaning": "The Most High, The Exalted",
+    "quran_ref": "Surah Al-Baqarah 2:255 — 'And He is the Most High, the Most Great.'",
+    "hadith_ref": "Sahih Muslim 772 — Praise of Allah's loftiness in prayer."
+  },
+  {
+    "name_id": 37,
+    "grid_position": 37,
+    "arabic": "الْكَبِيرُ",
+    "transliteration": "Al-Kabeer",
+    "aliases": ["al kabeer", "al kabir", "kabeer", "kabir", "الكبير", "كبير"],
+    "meaning": "The Greatest, The Most Grand",
+    "quran_ref": "Surah Ar-Ra'd 13:9 — 'Knower of the unseen and the witnessed, the Grand, the Exalted.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 38,
+    "grid_position": 38,
+    "arabic": "الْحَفِيظُ",
+    "transliteration": "Al-Hafeez",
+    "aliases": ["al hafeez", "al hafiz", "al hafidh", "hafeez", "hafiz", "الحفيظ", "حفيظ"],
+    "meaning": "The Preserver, The All-Heedful and All-Protecting",
+    "quran_ref": "Surah Hud 11:57 — 'Indeed, my Lord is, over all things, Guardian.'",
+    "hadith_ref": "Jami' at-Tirmidhi 2516 — 'Be mindful of Allah, and Allah will protect you.'"
+  },
+  {
+    "name_id": 39,
+    "grid_position": 39,
+    "arabic": "الْمُقِيتُ",
+    "transliteration": "Al-Muqeet",
+    "aliases": ["al muqeet", "al muqit", "muqeet", "muqit", "mukeet", "المقيت", "مقيت"],
+    "meaning": "The Sustainer",
+    "quran_ref": "Surah An-Nisa 4:85 — 'And ever is Allah, over all things, a Keeper.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 40,
+    "grid_position": 40,
+    "arabic": "الْحَسِيبُ",
+    "transliteration": "Al-Haseeb",
+    "aliases": ["al haseeb", "al hasib", "haseeb", "hasib", "الحسيب", "حسيب"],
+    "meaning": "The Reckoner, The Sufficient",
+    "quran_ref": "Surah An-Nisa 4:6 — 'And sufficient is Allah as Accountant.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 41,
+    "grid_position": 41,
+    "arabic": "الْجَلِيلُ",
+    "transliteration": "Al-Jaleel",
+    "aliases": ["al jaleel", "al jalil", "jaleel", "jalil", "الجليل", "جليل"],
+    "meaning": "The Majestic",
+    "quran_ref": "Surah Ar-Rahman 55:27 — 'And there will remain the Face of your Lord, Owner of Majesty and Honor.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 42,
+    "grid_position": 42,
+    "arabic": "الْكَرِيمُ",
+    "transliteration": "Al-Kareem",
+    "aliases": ["al kareem", "al karim", "kareem", "karim", "الكريم", "كريم"],
+    "meaning": "The Most Generous, The Most Esteemed",
+    "quran_ref": "Surah Al-Infitar 82:6 — 'O mankind, what has deceived you concerning your Lord, the Generous?'",
+    "hadith_ref": "Jami' at-Tirmidhi 3556 — 'Indeed Allah is Shy and Generous; He is shy to turn back empty the hands of His servant raised to Him.'"
+  },
+  {
+    "name_id": 43,
+    "grid_position": 43,
+    "arabic": "الرَّقِيبُ",
+    "transliteration": "Ar-Raqeeb",
+    "aliases": ["ar raqeeb", "ar raqib", "al raqib", "raqeeb", "raqib", "rakeeb", "الرقيب", "رقيب"],
+    "meaning": "The Watchful",
+    "quran_ref": "Surah An-Nisa 4:1 — 'Indeed Allah is ever, over you, an Observer.'",
+    "hadith_ref": "Sahih Muslim 8 — Hadith of Jibril on Ihsan: 'Worship Allah as though you see Him, for though you do not see Him, He sees you.'"
+  },
+  {
+    "name_id": 44,
+    "grid_position": 44,
+    "arabic": "الْمُجِيبُ",
+    "transliteration": "Al-Mujeeb",
+    "aliases": ["al mujeeb", "al mujib", "mujeeb", "mujib", "المجيب", "مجيب"],
+    "meaning": "The Responsive One",
+    "quran_ref": "Surah Hud 11:61 — 'Indeed, my Lord is near and responsive.'",
+    "hadith_ref": "Sahih al-Bukhari 1145 — 'Who is calling upon Me that I may answer him?'"
+  },
+  {
+    "name_id": 45,
+    "grid_position": 45,
+    "arabic": "الْوَاسِعُ",
+    "transliteration": "Al-Wasi'",
+    "aliases": ["al wasi", "al waasi", "wasi", "waasi", "wasee", "الواسع", "واسع"],
+    "meaning": "The All-Encompassing, The Boundless",
+    "quran_ref": "Surah Al-Baqarah 2:115 — 'Indeed, Allah is All-Encompassing and Knowing.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 46,
+    "grid_position": 46,
+    "arabic": "الْحَكِيمُ",
+    "transliteration": "Al-Hakeem",
+    "aliases": ["al hakeem", "al hakim", "hakeem", "hakim", "الحكيم", "حكيم"],
+    "meaning": "The All-Wise",
+    "quran_ref": "Surah Luqman 31:27 — 'Indeed, Allah is Exalted in Might and Wise.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 47,
+    "grid_position": 47,
+    "arabic": "الْوَدُودُ",
+    "transliteration": "Al-Wadood",
+    "aliases": ["al wadood", "al wadud", "wadood", "wadud", "الودود", "ودود"],
+    "meaning": "The Most Loving",
+    "quran_ref": "Surah Hud 11:90 — 'Indeed, my Lord is Merciful and Affectionate.'",
+    "hadith_ref": "Sahih al-Bukhari 3209 — 'When Allah loves a servant, He calls Jibril and says: I love so-and-so, so love him.'"
+  },
+  {
+    "name_id": 48,
+    "grid_position": 48,
+    "arabic": "الْمَجِيدُ",
+    "transliteration": "Al-Majeed",
+    "aliases": ["al majeed", "al majid", "majeed", "majid", "المجيد", "مجيد"],
+    "meaning": "The Glorious, The Most Honorable",
+    "quran_ref": "Surah Hud 11:73 — 'Indeed, He is Praiseworthy and Honorable.'",
+    "hadith_ref": "Sahih al-Bukhari 3370 — Recited in every prayer: 'Innaka Hamidun Majid.'"
+  },
+  {
+    "name_id": 49,
+    "grid_position": 49,
+    "arabic": "الْبَاعِثُ",
+    "transliteration": "Al-Ba'ith",
+    "aliases": ["al baith", "al baaith", "baith", "ba'ith", "bais", "الباعث", "باعث"],
+    "meaning": "The Resurrector, The Raiser of the Dead",
+    "quran_ref": "Surah Al-Hajj 22:7 — 'And Allah will resurrect those in the graves.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 50,
+    "grid_position": 50,
+    "arabic": "الشَّهِيدُ",
+    "transliteration": "Ash-Shaheed",
+    "aliases": ["ash shaheed", "ash shahid", "al shahid", "shaheed", "shahid", "الشهيد", "شهيد"],
+    "meaning": "The All- and Ever-Witnessing",
+    "quran_ref": "Surah Al-Buruj 85:9 — 'And Allah, over all things, is Witness.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 51,
+    "grid_position": 51,
+    "arabic": "الْحَقُّ",
+    "transliteration": "Al-Haqq",
+    "aliases": ["al haqq", "al haq", "haqq", "haq", "hakk", "الحق", "حق"],
+    "meaning": "The Absolute Truth",
+    "quran_ref": "Surah Al-Hajj 22:6 — 'That is because Allah is the Truth.'",
+    "hadith_ref": "Sahih al-Bukhari 1120 — Night prayer opening: 'Antal-Haqq, wa wa'dukal-haqq.'"
+  },
+  {
+    "name_id": 52,
+    "grid_position": 52,
+    "arabic": "الْوَكِيلُ",
+    "transliteration": "Al-Wakeel",
+    "aliases": ["al wakeel", "al wakil", "wakeel", "wakil", "الوكيل", "وكيل"],
+    "meaning": "The Trustee, The Disposer of Affairs",
+    "quran_ref": "Surah Ali 'Imran 3:173 — 'Sufficient for us is Allah, and He is the best Disposer of affairs.'",
+    "hadith_ref": "Sahih al-Bukhari 4563 — The words of Ibrahim (peace be upon him) when cast into the fire."
+  },
+  {
+    "name_id": 53,
+    "grid_position": 53,
+    "arabic": "الْقَوِيُّ",
+    "transliteration": "Al-Qawiyy",
+    "aliases": ["al qawiyy", "al qawi", "qawiyy", "qawi", "kawi", "القوي", "قوي"],
+    "meaning": "The All-Strong",
+    "quran_ref": "Surah Al-Hajj 22:40 — 'Indeed, Allah is Powerful and Exalted in Might.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 54,
+    "grid_position": 54,
+    "arabic": "الْمَتِينُ",
+    "transliteration": "Al-Mateen",
+    "aliases": ["al mateen", "al matin", "mateen", "matin", "المتين", "متين"],
+    "meaning": "The Firm, The Steadfast",
+    "quran_ref": "Surah Adh-Dhariyat 51:58 — 'The continual Provider, the firm possessor of strength.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 55,
+    "grid_position": 55,
+    "arabic": "الْوَلِيُّ",
+    "transliteration": "Al-Waliyy",
+    "aliases": ["al waliyy", "al wali", "waliyy", "wali", "الولي", "ولي"],
+    "meaning": "The Protecting Associate",
+    "quran_ref": "Surah Ash-Shuraa 42:28 — 'And He is the Protector, the Praiseworthy.'",
+    "hadith_ref": "Sahih al-Bukhari 6502 — Hadith Qudsi on the allies (awliya) of Allah."
+  },
+  {
+    "name_id": 56,
+    "grid_position": 56,
+    "arabic": "الْحَمِيدُ",
+    "transliteration": "Al-Hameed",
+    "aliases": ["al hameed", "al hamid", "hameed", "hamid", "الحميد", "حميد"],
+    "meaning": "The Praiseworthy",
+    "quran_ref": "Surah Ibrahim 14:8 — 'Indeed, Allah is Free of need and Praiseworthy.'",
+    "hadith_ref": "Sahih al-Bukhari 3370 — Recited in every prayer: 'Innaka Hamidun Majid.'"
+  },
+  {
+    "name_id": 57,
+    "grid_position": 57,
+    "arabic": "الْمُحْصِي",
+    "transliteration": "Al-Muhsee",
+    "aliases": ["al muhsee", "al muhsi", "muhsee", "muhsi", "المحصي", "محصي"],
+    "meaning": "The All-Enumerating, The Counter",
+    "quran_ref": "Surah Maryam 19:94 — 'He has enumerated them and counted them a [full] counting.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 58,
+    "grid_position": 58,
+    "arabic": "الْمُبْدِئُ",
+    "transliteration": "Al-Mubdi'",
+    "aliases": ["al mubdi", "mubdi", "mubdee", "المبدئ", "مبدئ", "المبدي"],
+    "meaning": "The Originator, The Initiator",
+    "quran_ref": "Surah Al-Buruj 85:13 — 'Indeed, it is He who originates [creation] and repeats.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 59,
+    "grid_position": 59,
+    "arabic": "الْمُعِيدُ",
+    "transliteration": "Al-Mu'eed",
+    "aliases": ["al mueed", "al muid", "mueed", "muid", "moeed", "المعيد", "معيد"],
+    "meaning": "The Restorer, The Reinstater",
+    "quran_ref": "Surah Yunus 10:4 — 'Indeed, He begins creation; then He repeats it.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 60,
+    "grid_position": 60,
+    "arabic": "الْمُحْيِي",
+    "transliteration": "Al-Muhyee",
+    "aliases": ["al muhyee", "al muhyi", "muhyee", "muhyi", "المحيي", "محيي"],
+    "meaning": "The Giver of Life",
+    "quran_ref": "Surah Ar-Rum 30:50 — 'Indeed, that [One] is the Giver of life to the dead.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 61,
+    "grid_position": 61,
+    "arabic": "الْمُمِيتُ",
+    "transliteration": "Al-Mumeet",
+    "aliases": ["al mumeet", "al mumit", "mumeet", "mumit", "المميت", "مميت"],
+    "meaning": "The Bringer of Death",
+    "quran_ref": "Surah Al-Hijr 15:23 — 'And indeed, it is We who give life and cause death.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 62,
+    "grid_position": 62,
+    "arabic": "الْحَيُّ",
+    "transliteration": "Al-Hayy",
+    "aliases": ["al hayy", "al hay", "hayy", "hay", "الحي", "حي"],
+    "meaning": "The Ever-Living",
+    "quran_ref": "Surah Al-Baqarah 2:255 — 'Allah — there is no deity except Him, the Ever-Living, the Sustainer of all existence.'",
+    "hadith_ref": "Jami' at-Tirmidhi 3524 — 'Ya Hayyu Ya Qayyum, bi-rahmatika astagheeth.'"
+  },
+  {
+    "name_id": 63,
+    "grid_position": 63,
+    "arabic": "الْقَيُّومُ",
+    "transliteration": "Al-Qayyoom",
+    "aliases": ["al qayyoom", "al qayyum", "qayyoom", "qayyum", "kayyum", "القيوم", "قيوم"],
+    "meaning": "The Sustainer, The Self-Subsisting",
+    "quran_ref": "Surah Ali 'Imran 3:2 — 'Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence.'",
+    "hadith_ref": "Jami' at-Tirmidhi 3524 — Invoked alongside Al-Hayy in times of hardship."
+  },
+  {
+    "name_id": 64,
+    "grid_position": 64,
+    "arabic": "الْوَاجِدُ",
+    "transliteration": "Al-Wajid",
+    "aliases": ["al wajid", "al waajid", "wajid", "waajid", "الواجد", "واجد"],
+    "meaning": "The Perceiver, The Finder",
+    "quran_ref": "Surah Ad-Duhaa 93:6-8 — 'Did He not find you an orphan and give [you] refuge?'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 65,
+    "grid_position": 65,
+    "arabic": "الْمَاجِدُ",
+    "transliteration": "Al-Maajid",
+    "aliases": ["al maajid", "al majid", "maajid", "الماجد", "ماجد"],
+    "meaning": "The Illustrious, The Magnificent",
+    "quran_ref": "Surah Al-Buruj 85:15 — 'Honorable Owner of the Throne.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 66,
+    "grid_position": 66,
+    "arabic": "الْوَاحِدُ",
+    "transliteration": "Al-Wahid",
+    "aliases": ["al wahid", "al waahid", "wahid", "waahid", "الواحد", "واحد"],
+    "meaning": "The One",
+    "quran_ref": "Surah Al-Baqarah 2:163 — 'And your god is one God.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 67,
+    "grid_position": 67,
+    "arabic": "الْأَحَدُ",
+    "transliteration": "Al-Ahad",
+    "aliases": ["al ahad", "ahad", "الأحد", "الاحد", "احد", "أحد"],
+    "meaning": "The Unique, The Only One",
+    "quran_ref": "Surah Al-Ikhlas 112:1 — 'Say, He is Allah, [who is] One.'",
+    "hadith_ref": "Sunan Abi Dawud 1493 — The Greatest Name of Allah invoked in supplication."
+  },
+  {
+    "name_id": 68,
+    "grid_position": 68,
+    "arabic": "الصَّمَدُ",
+    "transliteration": "As-Samad",
+    "aliases": ["as samad", "al samad", "samad", "الصمد", "صمد"],
+    "meaning": "The Eternal, Satisfier of All Needs",
+    "quran_ref": "Surah Al-Ikhlas 112:2 — 'Allah, the Eternal Refuge.'",
+    "hadith_ref": "Sunan Abi Dawud 1493 — Invoked as 'Al-Ahad As-Samad' in the Prophet's confirmed supplication."
+  },
+  {
+    "name_id": 69,
+    "grid_position": 69,
+    "arabic": "الْقَادِرُ",
+    "transliteration": "Al-Qadir",
+    "aliases": ["al qadir", "al qaadir", "qadir", "kadir", "القادر", "قادر"],
+    "meaning": "The Capable, The Powerful",
+    "quran_ref": "Surah Al-An'am 6:65 — 'Say, He is the [one] Able to send upon you affliction or relief.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 70,
+    "grid_position": 70,
+    "arabic": "الْمُقْتَدِرُ",
+    "transliteration": "Al-Muqtadir",
+    "aliases": ["al muqtadir", "muqtadir", "muktadir", "المقتدر", "مقتدر"],
+    "meaning": "The Omnipotent",
+    "quran_ref": "Surah Al-Qamar 54:55 — 'In a seat of honor near a Sovereign, Perfect in Ability.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 71,
+    "grid_position": 71,
+    "arabic": "الْمُقَدِّمُ",
+    "transliteration": "Al-Muqaddim",
+    "aliases": ["al muqaddim", "al muqadim", "muqaddim", "mukaddim", "المقدم", "مقدم"],
+    "meaning": "The Expediter, The Promoter",
+    "quran_ref": "Surah Qaf 50:28 — 'And I had already presented the threat to you.'",
+    "hadith_ref": "Sahih al-Bukhari 1120 — 'Antal-Muqaddimu wa Antal-Mu'akhkhir.'"
+  },
+  {
+    "name_id": 72,
+    "grid_position": 72,
+    "arabic": "الْمُؤَخِّرُ",
+    "transliteration": "Al-Mu'akhkhir",
+    "aliases": ["al muakhkhir", "al muakhir", "muakhkhir", "muakhir", "moakhir", "المؤخر", "مؤخر"],
+    "meaning": "The Delayer, The Retarder",
+    "quran_ref": "Surah Nuh 71:4 — 'Indeed, the time set by Allah, when it comes, will not be delayed.'",
+    "hadith_ref": "Sahih al-Bukhari 1120 — 'You are the One who brings forward and the One who puts back.'"
+  },
+  {
+    "name_id": 73,
+    "grid_position": 73,
+    "arabic": "الْأَوَّلُ",
+    "transliteration": "Al-Awwal",
+    "aliases": ["al awwal", "al awal", "awwal", "awal", "الأول", "الاول", "اول", "أول"],
+    "meaning": "The First",
+    "quran_ref": "Surah Al-Hadid 57:3 — 'He is the First and the Last, the Ascendant and the Intimate.'",
+    "hadith_ref": "Sahih Muslim 2713 — Bedtime supplication: 'Allahumma Antal-Awwalu falaysa qablaka shay.'"
+  },
+  {
+    "name_id": 74,
+    "grid_position": 74,
+    "arabic": "الْآخِرُ",
+    "transliteration": "Al-Akhir",
+    "aliases": ["al akhir", "al aakhir", "akhir", "aakhir", "الآخر", "الاخر", "آخر", "اخر"],
+    "meaning": "The Last",
+    "quran_ref": "Surah Al-Hadid 57:3 — 'He is the First and the Last.'",
+    "hadith_ref": "Sahih Muslim 2713 — 'And You are the Last, so there is nothing after You.'"
+  },
+  {
+    "name_id": 75,
+    "grid_position": 75,
+    "arabic": "الظَّاهِرُ",
+    "transliteration": "Az-Zahir",
+    "aliases": ["az zahir", "al zahir", "az dhaahir", "zahir", "dhaahir", "dhahir", "الظاهر", "ظاهر"],
+    "meaning": "The Manifest",
+    "quran_ref": "Surah Al-Hadid 57:3 — 'The Ascendant and the Intimate.'",
+    "hadith_ref": "Sahih Muslim 2713 — 'And You are Az-Zahir, so there is nothing above You.'"
+  },
+  {
+    "name_id": 76,
+    "grid_position": 76,
+    "arabic": "الْبَاطِنُ",
+    "transliteration": "Al-Batin",
+    "aliases": ["al batin", "al baatin", "batin", "baatin", "الباطن", "باطن"],
+    "meaning": "The Hidden One, Knower of the Hidden",
+    "quran_ref": "Surah Al-Hadid 57:3 — 'And He is, of all things, Knowing.'",
+    "hadith_ref": "Sahih Muslim 2713 — 'And You are Al-Batin, so there is nothing closer than You.'"
+  },
+  {
+    "name_id": 77,
+    "grid_position": 77,
+    "arabic": "الْوَالِي",
+    "transliteration": "Al-Waali",
+    "aliases": ["al waali", "al wali", "waali", "الوالي", "والي"],
+    "meaning": "The Governor, The Patron",
+    "quran_ref": "Surah Ar-Ra'd 13:11 — 'And they have not besides Him any patron.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 78,
+    "grid_position": 78,
+    "arabic": "الْمُتَعَالِي",
+    "transliteration": "Al-Muta'ali",
+    "aliases": ["al mutaali", "al muta'ali", "mutaali", "muta'ali", "mutaal", "المتعالي", "متعالي", "المتعال"],
+    "meaning": "The Self Exalted",
+    "quran_ref": "Surah Ar-Ra'd 13:9 — 'The Grand, the Exalted.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 79,
+    "grid_position": 79,
+    "arabic": "الْبَرُّ",
+    "transliteration": "Al-Barr",
+    "aliases": ["al barr", "al bar", "barr", "bar", "البر", "بر"],
+    "meaning": "The Source of Goodness, The Kind Benefactor",
+    "quran_ref": "Surah At-Tur 52:28 — 'Indeed, it is He who is the Beneficent, the Merciful.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 80,
+    "grid_position": 80,
+    "arabic": "التَّوَّابُ",
+    "transliteration": "At-Tawwab",
+    "aliases": ["at tawwab", "at tawab", "al tawwab", "tawwab", "tawab", "التواب", "تواب"],
+    "meaning": "The Ever-Pardoning, The Relenting",
+    "quran_ref": "Surah Al-Baqarah 2:37 — 'Indeed, it is He who is the Accepting of repentance, the Merciful.'",
+    "hadith_ref": "Sunan Abi Dawud 1516 — The Prophet repeated in one gathering: 'My Lord, forgive me and accept my repentance, for You are At-Tawwab Ar-Raheem.'"
+  },
+  {
+    "name_id": 81,
+    "grid_position": 81,
+    "arabic": "الْمُنْتَقِمُ",
+    "transliteration": "Al-Muntaqim",
+    "aliases": ["al muntaqim", "muntaqim", "muntakim", "المنتقم", "منتقم"],
+    "meaning": "The Avenger",
+    "quran_ref": "Surah As-Sajdah 32:22 — 'Indeed, We, from the criminals, will take retribution.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 82,
+    "grid_position": 82,
+    "arabic": "الْعَفُوُّ",
+    "transliteration": "Al-'Afuww",
+    "aliases": ["al afuww", "al afuw", "al afoo", "afuww", "afuw", "afoo", "العفو", "عفو"],
+    "meaning": "The Pardoner",
+    "quran_ref": "Surah An-Nisa 4:99 — 'And ever is Allah Pardoning and Forgiving.'",
+    "hadith_ref": "Jami' at-Tirmidhi 3513 — Laylat al-Qadr supplication: 'Allahumma innaka Afuwwun tuhibbul-afwa fa'fu anni.'"
+  },
+  {
+    "name_id": 83,
+    "grid_position": 83,
+    "arabic": "الرَّءُوفُ",
+    "transliteration": "Ar-Ra'oof",
+    "aliases": ["ar raoof", "ar rauf", "al rauf", "raoof", "rauf", "الرؤوف", "الرءوف", "رؤوف", "رءوف"],
+    "meaning": "The Most Kind",
+    "quran_ref": "Surah Al-Baqarah 2:207 — 'And Allah is Kind to [His] servants.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 84,
+    "grid_position": 84,
+    "arabic": "مَالِكُ الْمُلْكِ",
+    "transliteration": "Malik-ul-Mulk",
+    "aliases": ["malik ul mulk", "malik al mulk", "maalik ul mulk", "malikul mulk", "malikulmulk", "ملك الملك", "مالك الملك"],
+    "meaning": "Master of the Kingdom, Owner of the Dominion",
+    "quran_ref": "Surah Ali 'Imran 3:26 — 'Say, O Allah, Owner of Sovereignty, You give sovereignty to whom You will.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 85,
+    "grid_position": 85,
+    "arabic": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
+    "transliteration": "Dhul-Jalali wal-Ikram",
+    "aliases": ["dhul jalali wal ikram", "zul jalali wal ikram", "dhul jalal wal ikram", "zul jalal wal ikram", "dhuljalaliwalikram", "zuljalaliwalikram", "ذو الجلال والاكرام", "ذو الجلال والإكرام", "ذوالجلال والاكرام"],
+    "meaning": "Possessor of Glory and Honour",
+    "quran_ref": "Surah Ar-Rahman 55:78 — 'Blessed is the name of your Lord, Owner of Majesty and Honor.'",
+    "hadith_ref": "Jami' at-Tirmidhi 3525 — 'Be constant with Ya Dhal-Jalali wal-Ikram.'"
+  },
+  {
+    "name_id": 86,
+    "grid_position": 86,
+    "arabic": "الْمُقْسِطُ",
+    "transliteration": "Al-Muqsit",
+    "aliases": ["al muqsit", "al muksit", "muqsit", "muksit", "المقسط", "مقسط"],
+    "meaning": "The Equitable, The Requiter",
+    "quran_ref": "Surah Ali 'Imran 3:18 — 'Maintaining [creation] in justice.'",
+    "hadith_ref": "Sahih Muslim 1827 — 'Indeed the just will be on pulpits of light beside Allah.'"
+  },
+  {
+    "name_id": 87,
+    "grid_position": 87,
+    "arabic": "الْجَامِعُ",
+    "transliteration": "Al-Jami'",
+    "aliases": ["al jami", "al jaami", "jami", "jaami", "الجامع", "جامع"],
+    "meaning": "The Gatherer, The Uniter",
+    "quran_ref": "Surah Ali 'Imran 3:9 — 'Our Lord, surely You will gather the people for a Day about which there is no doubt.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 88,
+    "grid_position": 88,
+    "arabic": "الْغَنِيُّ",
+    "transliteration": "Al-Ghaniyy",
+    "aliases": ["al ghaniyy", "al ghani", "ghaniyy", "ghani", "gani", "الغني", "غني"],
+    "meaning": "The Self-Sufficient, The Wealthy",
+    "quran_ref": "Surah Muhammad 47:38 — 'And Allah is the Free of need, while you are the needy.'",
+    "hadith_ref": "Sahih Muslim 2577 — Hadith Qudsi: 'O My servants, you will not attain harming Me so as to harm Me, nor benefiting Me so as to benefit Me.'"
+  },
+  {
+    "name_id": 89,
+    "grid_position": 89,
+    "arabic": "الْمُغْنِي",
+    "transliteration": "Al-Mughnee",
+    "aliases": ["al mughnee", "al mughni", "mughnee", "mughni", "mugni", "المغني", "مغني"],
+    "meaning": "The Enricher",
+    "quran_ref": "Surah An-Najm 53:48 — 'And that it is He who enriches and suffices.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 90,
+    "grid_position": 90,
+    "arabic": "الْمَانِعُ",
+    "transliteration": "Al-Mani'",
+    "aliases": ["al mani", "al maani", "mani", "maani", "المانع", "مانع"],
+    "meaning": "The Withholder, The Preventer",
+    "quran_ref": "Surah Fatir 35:2 — 'Whatever Allah grants to people of mercy — none can withhold it.'",
+    "hadith_ref": "Sahih al-Bukhari 844 — After prayer: 'O Allah, none can withhold what You give, and none can give what You withhold.'"
+  },
+  {
+    "name_id": 91,
+    "grid_position": 91,
+    "arabic": "الضَّارُّ",
+    "transliteration": "Ad-Darr",
+    "aliases": [
+      "Az-Zarru",
+      "Az-Zarr",
+      "Al-Zarru",
+      "Al-Zarr",
+      "Zarru",
+      "Zarr",
+      "Ad-Darru",
+      "Ad-Darr",
+      "Al-Darr",
+      "Darru",
+      "Darr",
+      "ad darr",
+      "ad daar",
+      "al darr",
+      "az zarru",
+      "az zarr",
+      "al zarru",
+      "al zarr",
+      "darr",
+      "daar",
+      "الضار",
+      "الضارُّ",
+      "ضار",
+      "الزار",
+      "زار"
+    ],
+    "meaning": "The Distresser, The Creator of Harm",
+    "quran_ref": "Surah Al-An'am 6:17 — 'And if Allah should touch you with adversity, there is no remover of it except Him.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated alongside An-Nafi' among the 99 Names."
+  },
+  {
+    "name_id": 92,
+    "grid_position": 92,
+    "arabic": "النَّافِعُ",
+    "transliteration": "An-Nafi'",
+    "aliases": ["an nafi", "an naafi", "al nafi", "nafi", "naafi", "النافع", "نافع"],
+    "meaning": "The Propitious, The Benefactor",
+    "quran_ref": "Surah Al-An'am 6:17 — 'And if He touches you with good — then He is over all things competent.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 93,
+    "grid_position": 93,
+    "arabic": "النُّورُ",
+    "transliteration": "An-Noor",
+    "aliases": ["an noor", "an nur", "al noor", "al nur", "noor", "nur", "النور", "نور"],
+    "meaning": "The Light, The Illuminator",
+    "quran_ref": "Surah An-Nur 24:35 — 'Allah is the Light of the heavens and the earth.'",
+    "hadith_ref": "Sahih al-Bukhari 1120 — Night prayer: 'To You belongs all praise; You are the Light of the heavens and the earth.'"
+  },
+  {
+    "name_id": 94,
+    "grid_position": 94,
+    "arabic": "الْهَادِي",
+    "transliteration": "Al-Hadi",
+    "aliases": ["al hadi", "al haadi", "hadi", "haadi", "الهادي", "هادي"],
+    "meaning": "The Guide",
+    "quran_ref": "Surah Al-Furqan 25:31 — 'And sufficient is your Lord as a guide and a helper.'",
+    "hadith_ref": "Sahih Muslim 2577 — Hadith Qudsi: 'O My servants, all of you are astray except those I have guided, so seek guidance of Me and I shall guide you.'"
+  },
+  {
+    "name_id": 95,
+    "grid_position": 95,
+    "arabic": "الْبَدِيعُ",
+    "transliteration": "Al-Badee'",
+    "aliases": ["al badee", "al badi", "badee", "badi", "البديع", "بديع"],
+    "meaning": "The Incomparable Originator",
+    "quran_ref": "Surah Al-Baqarah 2:117 — 'Originator of the heavens and the earth.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 96,
+    "grid_position": 96,
+    "arabic": "الْبَاقِي",
+    "transliteration": "Al-Baqi",
+    "aliases": ["al baqi", "al baaqi", "baqi", "baaqi", "baki", "الباقي", "باقي"],
+    "meaning": "The Everlasting",
+    "quran_ref": "Surah Ar-Rahman 55:27 — 'And there will remain the Face of your Lord, Owner of Majesty and Honor.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 97,
+    "grid_position": 97,
+    "arabic": "الْوَارِثُ",
+    "transliteration": "Al-Warith",
+    "aliases": ["al warith", "al waarith", "warith", "waris", "الوارث", "وارث"],
+    "meaning": "The Inheritor, The Heir",
+    "quran_ref": "Surah Al-Hijr 15:23 — 'And indeed, it is We who give life and cause death, and We are the Inheritor.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 98,
+    "grid_position": 98,
+    "arabic": "الرَّشِيدُ",
+    "transliteration": "Ar-Rasheed",
+    "aliases": ["al-rashid", "al rashid", "ar-rashid", "ar rashid", "al-rasheed", "al rasheed", "ar-rasheed", "ar rasheed", "rashid", "rasheed", "rushed", "a rashid", "harashid", "الرشيد", "رشيد"],
+    "meaning": "The Guide, Infallible Teacher",
+    "quran_ref": "Surah Al-Jinn 72:2 — 'It guides to the right course.'",
+    "hadith_ref": "Sahih al-Bukhari 2736 — Enumerated among the 99 Beautiful Names of Allah."
+  },
+  {
+    "name_id": 99,
+    "grid_position": 99,
+    "arabic": "الصَّبُورُ",
+    "transliteration": "As-Sabur",
+    "aliases": ["as sabur", "as saboor", "al sabur", "sabur", "saboor", "الصبور", "صبور"],
+    "meaning": "The Forbearing, The Patient",
+    "quran_ref": "Surah Al-Anfal 8:46 — 'Indeed, Allah is with the patient.'",
+    "hadith_ref": "Sahih al-Bukhari 7378 — 'None is more patient than Allah against a harmful saying He hears.'"
+  }
+]

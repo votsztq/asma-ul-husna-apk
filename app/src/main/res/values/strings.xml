@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Learn-It</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Learn</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Spontaneous Recall &amp; Contemplation</string>
+    <string name="home_mastery_label">Names Learned</string>
+    <string name="home_hadith_quote">“Allah has ninety-nine names, i.e. one hundred minus one, and whoever knows them will go to Paradise.”</string>
+    <string name="home_hadith_source">— Sahih al-Bukhari (2736) &amp; Sahih Muslim (2677)</string>
+    <string name="home_start_assessment">Start Challenge</string>
+    <string name="home_resume_assessment">Resume Active Assessment</string>
+    <string name="home_explore_title">Learn 99 Names</string>
+    <string name="home_explore_subtitle">Calligraphy, meanings, verses &amp; audio</string>
+    <string name="home_hadith_collection_title">Hadith Collection</string>
+    <string name="home_hadith_collection_subtitle">50 authentic narrations on Allah\'s Names &amp; remembrance</string>
+    <string name="home_flowing_names_label">The 99 Beautiful Names</string>
+
+    <!-- Assessment -->
+    <string name="mode_speak">Speak</string>
+    <string name="mode_write">Write</string>
+    <string name="see_score_cta">See score →</string>
+    <string name="back_to_recall">Back to Recall</string>
+    <string name="listening_status">Listening — Speak any Name of Allah</string>
+    <string name="paused_status">Tap microphone to continue listening</string>
+    <string name="mic_permission_needed">Microphone access needed for Speak Mode</string>
+    <string name="recall_helper_text">Recall freely in any order</string>
+    <string name="uncertain_repeat_prompt">Please repeat clearly</string>
+    <string name="progress_quietly_recorded">Progress is quietly recorded</string>
+    <string name="end_assessment">End Assessment</string>
+    <string name="write_input_placeholder">Type in Arabic or transliteration…</string>
+    <string name="grant_mic_permission">Enable Microphone</string>
+
+    <!-- Recall Map & Hints -->
+    <string name="recall_map_title">99-Circle Recall Map</string>
+    <string name="legend_independent">Independent</string>
+    <string name="legend_assisted">Assisted</string>
+    <string name="legend_unrecalled">Not Recalled</string>
+    <string name="hint_sheet_note">Viewing a hint marks this circle amber. Assisted names do not count toward your independent score.</string>
+    <string name="hint_step1_title">Meaning Clue</string>
+    <string name="hint_step2_button">Hear Hint</string>
+    <string name="hint_step3_button">Show Transliteration</string>
+    <string name="hint_step4_button">Reveal Name</string>
+
+    <!-- Explore -->
+    <string name="explore_search_hint">Search Arabic, transliteration, meaning, or #</string>
+    <string name="quran_reference_label">Quranic Reference</string>
+    <string name="hadith_reference_label">Hadith Context</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progress &amp; History</string>
+    <string name="progress_subtitle_overall_mastery">Overall Mastery</string>
+    <string name="progress_analytics_title">Recall Analytics</string>
+    <string name="progress_analytics_locked_msg">Complete 5 tests to unlock analytics</string>
+    <string name="session_summary_title">Session Recall Map</string>
+    <string name="chronological_recall_order">Chronological Recall Order</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_voice_language">Voice Recognition Language</string>
+    <string name="settings_feedback">Experience &amp; Reminders</string>
+    <string name="settings_haptic_feedback">Soft Haptic Feedback</string>
+    <string name="settings_daily_reminders">Daily 24h Reminders</string>
+    <string name="settings_daily_reminders_desc">Receive a gentle local reminder every 24 hours to practice</string>
+    <string name="settings_theme">Appearance</string>
+</resources>
